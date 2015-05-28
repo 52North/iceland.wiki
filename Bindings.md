@@ -1,1 +1,1 @@
-This section describes how to implement a new Binding for a service
+This section describes how to implement and configure a new Binding.
