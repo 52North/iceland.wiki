@@ -1,1 +1,1 @@
-This section describes how to add a new Service
+This section describes how to implement and configure a new OGC Service.
