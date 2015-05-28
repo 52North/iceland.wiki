@@ -1,0 +1,1 @@
+This section describes how to implement a new Binding for a service
