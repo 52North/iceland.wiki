@@ -1,1 +1,1 @@
-This section describes how to add a new Decoder
+This section describes how to implement and configure a new Decoder
