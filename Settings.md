@@ -4,7 +4,7 @@ The currently supported [SettingDefinition](../blob/develop/src/main/java/org/n5
 ### BooleanSettingDefinition
 The [BooleanSettingDefinition](../blob/develop/src/main/java/org/n52/iceland/config/settings/BooleanSettingDefinition.java) for boolean values.
 ### ChoiceSettingDefinition
-The [ChoiceSettingDefinition](../blob/develop/src/main/java/org/n52/iceland/config/settings/ChoiceSettingDefinition.java) for boolean values.
+The [ChoiceSettingDefinition](../blob/develop/src/main/java/org/n52/iceland/config/settings/ChoiceSettingDefinition.java) for choice values.
 ### FileSettingDefinition
 The [FileSettingDefinition](../blob/develop/src/main/java/org/n52/iceland/config/settings/FileSettingDefinition.java) for Files.
 ### IntegerSettingDefinition
